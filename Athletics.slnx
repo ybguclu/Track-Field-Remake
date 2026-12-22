@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Athletics/Athletics.vcxproj" Id="6cf99aaa-7383-4018-b282-3fb72c707f7a" />
+</Solution>
